@@ -1,0 +1,8 @@
+[build]
+builder = "NIXPACKS"
+
+[deploy]
+startCommand = "./target/release/grust"
+healthcheckPath = "/kesehatan"
+healthcheckTimeout = 30
+restartPolicyType = "ON_FAILURE"

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>{% block title %}GRust{% endblock %}</title>
+    <style>
+        :root {
+            --bg: #f5f5f4;
+            --panel: #ffffff;
+            --ink: #1c1917;
+            --muted: #78716c;
+            --line: #e7e5e4;
+            --primary: #0f172a;
+            --on-primary: #ffffff;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #0f0e0d;
+                --panel: #1c1917;
+                --ink: #f5f5f4;
+                --muted: #a8a29e;
+                --line: #292524;
+                --primary: #e7e5e4;
+                --on-primary: #1c1917;
+            }
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--ink);
+            font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+        }
+        main { max-width: 640px; margin: 0 auto; padding: 1rem; }
+        .kartu {
+            background: var(--panel);
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 1rem 1.25rem;
+            margin-bottom: 0.75rem;
+        }
+        .muted { color: var(--muted); font-size: 0.875rem; }
+        h1 { font-size: 1.25rem; }
+    </style>
+</head>
+<body>
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+</body>
+</html>

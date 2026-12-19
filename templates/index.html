@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}GRust — Beranda{% endblock %}
+{% block content %}
+    <h1>GRust</h1>
+    <p class="muted">Latihan menulis ulang GoJak TechOps pakai Rust (Axum), database sama dengan GLaravel.</p>
+
+    <div class="kartu">
+        <strong>{{ jumlah_komputer }}</strong> komputer aktif tercatat di database.
+    </div>
+    <div class="kartu">
+        <strong>{{ jumlah_printer }}</strong> printer aktif tercatat di database.
+    </div>
+{% endblock %}
