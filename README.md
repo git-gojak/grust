@@ -5,6 +5,8 @@ Latihan menulis ulang [GoJak TechOps](https://github.com/git-gojak/gojak) pakai 
 ## Kenapa ada proyek ini
 GLaravel (Laravel/PHP) sudah selesai dan tetap jalan di `glaravel.vercel.app`. Proyek ini terpisah total — repo lain, bahasa lain, platform deploy lain — supaya tidak tercampur. Database-nya **sama** (Neon "gojak-next"), karena memang cuma latihan pakai data yang sama, bukan menyaingi.
 
+Rencana fitur dan tahapan ada di [`docs/PRD.md`](docs/PRD.md). Aturan wajib untuk yang mengerjakan (termasuk agen AI) ada di [`AGENTS.md`](AGENTS.md).
+
 ## Stack
 - **Rust** + **Axum** (web framework)
 - **sqlx** untuk akses PostgreSQL (query terikat/bind, bukan menyusun SQL dari input pengguna)
