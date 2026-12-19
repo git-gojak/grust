@@ -1,8 +1,8 @@
 [build]
-builder = "NIXPACKS"
+builder = "RAILPACK"
 
 [deploy]
-startCommand = "./target/release/grust"
+startCommand = "./bin/grust"
 healthcheckPath = "/kesehatan"
 healthcheckTimeout = 30
 restartPolicyType = "ON_FAILURE"

@@ -29,13 +29,14 @@ async fn main() -> anyhow::Result<()> {
 
     let db = db::buat_pool(&database_url).await?;
 
-    // Tera 2.x tidak lagi menerima pola glob langsung di `new()`, jadi tiap
-    // file template didaftarkan satu-satu di sini. Tambah baris baru di sini
-    // kalau nanti ada file .html baru di folder templates/.
+    // Isi file template ditanam langsung ke dalam binary lewat include_str!
+    // (bukan dibaca dari folder templates/ saat server jalan), supaya tidak
+    // tergantung di mana platform deploy (Railway dkk.) meletakkan file hasil
+    // build. Tambah baris baru di sini kalau nanti ada file .html baru.
     let mut tera_mesin = tera::Tera::new();
-    tera_mesin.add_template_files([
-        ("templates/base.html", Some("base.html")),
-        ("templates/index.html", Some("index.html")),
+    tera_mesin.add_raw_templates([
+        ("base.html", include_str!("../templates/base.html")),
+        ("index.html", include_str!("../templates/index.html")),
     ])?;
     let tera = Arc::new(tera_mesin);
 
