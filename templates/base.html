@@ -13,6 +13,10 @@
             --line: #e7e5e4;
             --primary: #0f172a;
             --on-primary: #ffffff;
+            --galat-bg: #fee2e2;
+            --galat-ink: #991b1b;
+            --cocok-bg: #dcfce7;
+            --cocok-ink: #166534;
         }
         @media (prefers-color-scheme: dark) {
             :root {
@@ -23,6 +27,10 @@
                 --line: #292524;
                 --primary: #e7e5e4;
                 --on-primary: #1c1917;
+                --galat-bg: #450a0a;
+                --galat-ink: #fecaca;
+                --cocok-bg: #052e16;
+                --cocok-ink: #bbf7d0;
             }
         }
         * { box-sizing: border-box; }
@@ -42,6 +50,40 @@
         }
         .muted { color: var(--muted); font-size: 0.875rem; }
         h1 { font-size: 1.25rem; }
+        a { color: var(--ink); }
+        label { display: block; margin-bottom: 0.25rem; font-size: 0.875rem; }
+        input[type="email"], input[type="password"], input[type="text"] {
+            width: 100%;
+            padding: 0.5rem 0.625rem;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            background: var(--panel);
+            color: var(--ink);
+            margin-bottom: 0.75rem;
+            font-size: 1rem;
+        }
+        .baris-cek { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.75rem; }
+        .baris-cek label { margin-bottom: 0; }
+        .tombol {
+            display: inline-block;
+            width: 100%;
+            padding: 0.625rem;
+            border: none;
+            border-radius: 8px;
+            background: var(--primary);
+            color: var(--on-primary);
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .galat, .cocok {
+            border-radius: 8px;
+            padding: 0.625rem 0.75rem;
+            margin-bottom: 0.75rem;
+            font-size: 0.875rem;
+        }
+        .galat { background: var(--galat-bg); color: var(--galat-ink); }
+        .cocok { background: var(--cocok-bg); color: var(--cocok-ink); }
     </style>
 </head>
 <body>

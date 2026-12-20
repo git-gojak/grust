@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}GRust — Masuk{% endblock %}
+{% block content %}
+    <h1>Masuk</h1>
+
+    {% if galat %}
+        <div class="galat">{{ galat }}</div>
+    {% endif %}
+
+    <form method="post" action="/login">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required autofocus>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required>
+
+        <div class="baris-cek">
+            <input type="checkbox" id="ingat" name="ingat">
+            <label for="ingat">Ingat saya (7 hari)</label>
+        </div>
+
+        <button type="submit" class="tombol">Masuk</button>
+    </form>
+
+    <p class="muted"><a href="/lupa-password">Lupa password?</a></p>
+{% endblock %}
